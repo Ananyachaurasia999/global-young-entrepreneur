@@ -1,0 +1,5 @@
+{
+  "name": "Young Entrepreneur Hub AI Validator",
+  "description": "An AI-powered app that provides instant feedback on startup ideas .Users can submit their idea and receive scores on innovation and feasibility, along with market potential keywords and a summary.",
+  "requestFramePermissions": []
+}
